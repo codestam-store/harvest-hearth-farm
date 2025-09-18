@@ -1,17 +1,18 @@
 import type { Metadata } from "next"
-import ContactPageClient from "@/components/contact-page-client"
+import { ContactPageClient } from "@/components/contact-page-client"
 
 export const metadata: Metadata = {
-  title: "Contact Us - Wanderlust",
-  description: "Get in touch with our eco-tourism experts. We're here to help you plan your next sustainable adventure and answer any questions about our services.",
+  title: "Contact Us - Visit Our Farm &amp; Restaurant",
+  description: "Get in touch with Harvest &amp; Hearth for restaurant reservations, farm tours, private events, and general inquiries. Located in Greenfield Valley, CA. Multiple ways to connect with our farm family.",
   keywords: [
-    "contact Wanderlust",
-    "eco-tourism contact",
-    "travel planning",
-    "sustainable travel support",
-    "adventure booking",
-    "travel consultation",
-    "Wanderlust"
+    "contact farm restaurant",
+    "restaurant reservations",
+    "farm tours booking",
+    "private events",
+    "farm store hours",
+    "visit organic farm",
+    "Greenfield Valley",
+    "Harvest Hearth"
   ],
   authors: [{ name: "Codestam Technologies" }],
   creator: "Codestam Technologies",
@@ -24,14 +25,23 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://codestam.com/contact",
-    title: "Contact Us - Wanderlust",
-    description: "Get in touch with our eco-tourism experts. We're here to help you plan your next sustainable adventure and answer any questions about our services.",
-    siteName: "Wanderlust",
+    title: "Contact Us - Visit Our Farm &amp; Restaurant",
+    description: "Get in touch with Harvest &amp; Hearth for restaurant reservations, farm tours, private events, and general inquiries. Located in Greenfield Valley, CA. Multiple ways to connect with our farm family.",
+    siteName: "Harvest &amp; Hearth",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Contact Us - Visit Our Farm &amp; Restaurant",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us - Wanderlust",
-    description: "Get in touch with our eco-tourism experts. We're here to help you plan your next sustainable adventure and answer any questions about our services.",
+    title: "Contact Us - Visit Our Farm &amp; Restaurant",
+    description: "Get in touch with Harvest &amp; Hearth for restaurant reservations, farm tours, private events, and general inquiries. Located in Greenfield Valley, CA. Multiple ways to connect with our farm family.",
+    images: ["/og-image.jpg"],
     creator: "@codestam",
   },
 }
